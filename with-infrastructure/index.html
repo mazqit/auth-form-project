@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Форма входа в личный кабинет" />
+    <title>Вход - AuthForm</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <a class="logo" href="#" aria-label="AuthForm - на главную">
+          <span class="logo__mark" aria-hidden="true">AF</span>
+          <span class="logo__text">AuthForm</span>
+        </a>
+        <nav class="page__nav" aria-label="Основная навигация">
+          <a class="nav-link" href="#">Возможности</a>
+          <a class="nav-link" href="#">Тарифы</a>
+          <a class="nav-link" href="#">Поддержка</a>
+        </nav>
+      </header>
+
+      <main class="page__main">
+        <section class="auth" aria-labelledby="auth-title">
+          <h1 class="auth__title" id="auth-title">С возвращением</h1>
+          <p class="auth__subtitle">Войдите, чтобы продолжить</p>
+
+          <div class="auth__socials">
+            <button
+              type="button"
+              class="btn btn--social"
+              id="btn-google"
+              aria-label="Войти через Google"
+            >
+              <img class="btn__icon" src="/src/assets/google.svg" alt="" aria-hidden="true" />
+              <span>Продолжить с Google</span>
+            </button>
+            <button
+              type="button"
+              class="btn btn--social"
+              id="btn-yandex"
+              aria-label="Войти через Яндекс"
+            >
+              <img class="btn__icon" src="/src/assets/yandex.svg" alt="" aria-hidden="true" />
+              <span>Продолжить с Яндекс</span>
+            </button>
+          </div>
+
+          <div class="auth__divider" role="separator" aria-label="или">
+            <span>или</span>
+          </div>
+
+          <form class="auth__form" id="login-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="login">Email или телефон</label>
+              <input
+                class="field__input"
+                id="login"
+                name="login"
+                type="text"
+                inputmode="email"
+                autocomplete="username"
+                placeholder="you@example.com"
+                aria-describedby="login-error"
+                required
+              />
+              <p class="field__error" id="login-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="password">Пароль</label>
+              <div class="field__control">
+                <input
+                  class="field__input"
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="Минимум 8 символов"
+                  aria-describedby="password-error"
+                  required
+                />
+                <button
+                  type="button"
+                  class="field__toggle"
+                  id="toggle-password"
+                  aria-label="Показать пароль"
+                  aria-pressed="false"
+                >
+                  Показать
+                </button>
+              </div>
+              <p class="field__error" id="password-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="auth__row">
+              <a class="link" href="#">Забыли пароль?</a>
+              <label class="checkbox">
+                <input class="checkbox__input" id="remember" name="remember" type="checkbox" />
+                <span class="checkbox__box" aria-hidden="true"></span>
+                <span class="checkbox__label">Запомнить меня</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary" id="submit-btn">
+              <span class="btn__label">Войти</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+
+            <p class="auth__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="auth__footer">Нет аккаунта? <a class="link" href="#">Создать</a></p>
+        </section>
+      </main>
+
+      <footer class="page__footer">
+        <p class="page__copyright">© 2026 AuthForm. Все права защищены.</p>
+        <nav class="page__footer-nav" aria-label="Навигация в подвале">
+          <a class="nav-link" href="#">Политика</a>
+          <a class="nav-link" href="#">Условия</a>
+        </nav>
+      </footer>
+    </div>
+
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
