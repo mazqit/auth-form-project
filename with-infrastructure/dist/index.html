@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Форма входа в личный кабинет" />
+    <title>Вход - AuthForm</title>
+    <script type="module" crossorigin src="/assets/index-DvqSLyFG.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-7sZiaF6a.css">
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <a class="logo" href="#" aria-label="AuthForm - на главную">
+          <span class="logo__mark" aria-hidden="true">AF</span>
+          <span class="logo__text">AuthForm</span>
+        </a>
+        <nav class="page__nav" aria-label="Основная навигация">
+          <a class="nav-link" href="#">Возможности</a>
+          <a class="nav-link" href="#">Тарифы</a>
+          <a class="nav-link" href="#">Поддержка</a>
+        </nav>
+      </header>
+
+      <main class="page__main">
+        <section class="auth" aria-labelledby="auth-title">
+          <h1 class="auth__title" id="auth-title">С возвращением</h1>
+          <p class="auth__subtitle">Войдите, чтобы продолжить</p>
+
+          <div class="auth__socials">
+            <button
+              type="button"
+              class="btn btn--social"
+              id="btn-google"
+              aria-label="Войти через Google"
+            >
+              <img class="btn__icon" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/PjwhRE9DVFlQRSBzdmcgIFBVQkxJQyAnLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4nICAnaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkJz48c3ZnIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDUxMiA1MTIiIGlkPSJMYXllcl8xIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB4bWw6c3BhY2U9InByZXNlcnZlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIj48Zz48cGF0aCBkPSJNNDIuNCwxNDUuOWMxNS41LTMyLjMsMzcuNC01OS42LDY1LTgyLjNjMzcuNC0zMC45LDgwLjMtNDkuNSwxMjguNC01NS4yYzU2LjUtNi43LDEwOS42LDQsMTU4LjcsMzMuNCAgIGMxMi4yLDcuMywyMy42LDE1LjYsMzQuNSwyNC42YzIuNywyLjIsMi40LDMuNSwwLjEsNS43Yy0yMi4zLDIyLjItNDQuNiw0NC40LTY2LjcsNjYuOGMtMi42LDIuNi00LDIuNC02LjgsMC4zICAgYy02NC44LTQ5LjktMTU5LjMtMzYuNC0yMDcuNiwyOS42Yy04LjUsMTEuNi0xNS40LDI0LjEtMjAuMiwzNy43Yy0wLjQsMS4yLTEuMiwyLjMtMS44LDMuNWMtMTIuOS05LjgtMjUuOS0xOS42LTM4LjctMjkuNSAgIEM3Mi4zLDE2OSw1Ny4zLDE1Ny41LDQyLjQsMTQ1Ljl6IiBmaWxsPSIjRTk0MzM1Ii8+PHBhdGggZD0iTTEyNiwzMDMuOGM0LjMsOS41LDcuOSwxOS40LDEzLjMsMjguM2MyMi43LDM3LjIsNTUuMSw2MS4xLDk3LjgsNjkuNmMzOC41LDcuNyw3NS41LDIuNSwxMTAtMTYuOCAgIGMxLjItMC42LDIuNC0xLjIsMy41LTEuOGMwLjYsMC42LDEuMSwxLjMsMS43LDEuOGMyNS44LDIwLDUxLjcsNDAsNzcuNSw2MGMtMTIuNCwxMi4zLTI2LjUsMjIuMi00MS41LDMwLjggICBjLTQzLjUsMjQuOC05MC42LDM0LjgtMTQwLjIsMzFDMTg2LjMsNTAxLjksMTMzLDQ3Ny41LDg5LDQzMy41Yy0xOS4zLTE5LjMtMzUuMi00MS4xLTQ2LjctNjZjMTAuNy04LjIsMjEuNC0xNi4zLDMyLjEtMjQuNSAgIEM5MS42LDMyOS45LDEwOC44LDMxNi45LDEyNiwzMDMuOHoiIGZpbGw9IiMzNEE4NTMiLz48cGF0aCBkPSJNNDI5LjksNDQ0LjljLTI1LjgtMjAtNTEuNy00MC03Ny41LTYwYy0wLjYtMC41LTEuMi0xLjItMS43LTEuOGM4LjktNi45LDE4LTEzLjYsMjUuMy0yMi40ICAgYzEyLjItMTQuNiwyMC4zLTMxLjEsMjQuNS00OS42YzAuNS0yLjMsMC4xLTMuMS0yLjItM2MtMS4yLDAuMS0yLjMsMC0zLjUsMGMtNDAuOCwwLTgxLjctMC4xLTEyMi41LDAuMWMtNC41LDAtNS41LTEuMi01LjQtNS41ICAgYzAuMi0yOSwwLjItNTgsMC04N2MwLTMuNywxLTQuNyw0LjctNC43Yzc0LjgsMC4xLDE0OS42LDAuMSwyMjQuNSwwYzMuMiwwLDQuNSwwLjgsNS4zLDQuMmM2LjEsMjcuNSw1LjcsNTUuMSwyLDgyLjkgICBjLTMsMjIuMi04LjQsNDMuNy0xNi43LDY0LjVjLTEyLjMsMzAuNy0zMC40LDU3LjUtNTQuMiw4MC41QzQzMS42LDQ0My44LDQzMC43LDQ0NC4zLDQyOS45LDQ0NC45eiIgZmlsbD0iIzQyODVGMyIvPjxwYXRoIGQ9Ik0xMjYsMzAzLjhjLTE3LjIsMTMuMS0zNC40LDI2LjEtNTEuNiwzOS4yYy0xMC43LDguMS0yMS40LDE2LjMtMzIuMSwyNC41QzM0LDM1Mi4xLDI4LjYsMzM1LjgsMjQuMiwzMTkgICBjLTguNC0zMi41LTkuNy02NS41LTUuMS05OC42YzMuNi0yNiwxMS4xLTUxLDIzLjItNzQuNGMxNSwxMS41LDI5LjksMjMuMSw0NC45LDM0LjZjMTIuOSw5LjksMjUuOCwxOS43LDM4LjcsMjkuNSAgIGMtMi4yLDEwLjctNS4zLDIxLjItNi4zLDMyLjJjLTEuOCwyMCwwLjEsMzkuNSw1LjgsNTguN0MxMjUuOCwzMDEuOCwxMjUuOSwzMDIuOCwxMjYsMzAzLjh6IiBmaWxsPSIjRkFCQjA2Ii8+PC9nPjwvc3ZnPg==" alt="" aria-hidden="true" />
+              <span>Продолжить с Google</span>
+            </button>
+            <button
+              type="button"
+              class="btn btn--social"
+              id="btn-yandex"
+              aria-label="Войти через Яндекс"
+            >
+              <img class="btn__icon" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/PjwhRE9DVFlQRSBzdmcgIFBVQkxJQyAnLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4nICAnaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkJz48c3ZnIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDUxMiA1MTIiIGhlaWdodD0iNTEycHgiIGlkPSJMYXllcl8xIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEycHgiIHhtbDpzcGFjZT0icHJlc2VydmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPjxnPjxjaXJjbGUgY3g9IjI1NS45OTkiIGN5PSIyNTYiIHI9IjI1MS40MDgiLz48L2c+PHBhdGggZD0iTTMxMy40NzUsMTA1LjM2NmgtNDUuNjQ4Yy00NC44NTQsMC04Mi44OTIsMzQuMTQyLTgyLjg5MiwxMDAuNDI3ICBjMCwzOS43NjUsMTguNDIsNjkuMDg0LDUxLjI1LDgzLjU0N2wtNjEuMjYyLDExMC44NjljLTIuMDA1LDMuNjE5LDAsNi40MjYsMy4yMDIsNi40MjZoMjguNDMzYzIuNCwwLDQuMDEtMC44MDEsNC44MS0yLjgwNyAgbDU1LjY1OS0xMDguODYzaDIwLjAyMXYxMDguODYzYzAsMS4xOTcsMS4xOTcsMi44MDcsMi43OTksMi44MDdoMjQuODMyYzIuNCwwLDMuMjAzLTEuMjA1LDMuMjAzLTMuMjA1VjEwOS4zODMgIEMzMTcuODgxLDEwNi41NzEsMzE2LjI3OSwxMDUuMzY2LDMxMy40NzUsMTA1LjM2NnogTTI4Ny4wNDcsMjY5LjI2aC0xNi44MThjLTI2LjQyNywwLTUyLjA1My0xOS4yODEtNTIuMDUzLTY3LjQ4MyAgYzAtNTAuMjIsMjQuMDI0LTcwLjcwNSw0OC40NDgtNzAuNzA1aDIwLjQyNFYyNjkuMjZ6IiBmaWxsPSIjRkZGRkZGIiBpZD0icGF0aDQwIi8+PC9zdmc+" alt="" aria-hidden="true" />
+              <span>Продолжить с Яндекс</span>
+            </button>
+          </div>
+
+          <div class="auth__divider" role="separator" aria-label="или">
+            <span>или</span>
+          </div>
+
+          <form class="auth__form" id="login-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="login">Email или телефон</label>
+              <input
+                class="field__input"
+                id="login"
+                name="login"
+                type="text"
+                inputmode="email"
+                autocomplete="username"
+                placeholder="you@example.com"
+                aria-describedby="login-error"
+                required
+              />
+              <p class="field__error" id="login-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="password">Пароль</label>
+              <div class="field__control">
+                <input
+                  class="field__input"
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="Минимум 8 символов"
+                  aria-describedby="password-error"
+                  required
+                />
+                <button
+                  type="button"
+                  class="field__toggle"
+                  id="toggle-password"
+                  aria-label="Показать пароль"
+                  aria-pressed="false"
+                >
+                  Показать
+                </button>
+              </div>
+              <p class="field__error" id="password-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="auth__row">
+              <a class="link" href="#">Забыли пароль?</a>
+              <label class="checkbox">
+                <input class="checkbox__input" id="remember" name="remember" type="checkbox" />
+                <span class="checkbox__box" aria-hidden="true"></span>
+                <span class="checkbox__label">Запомнить меня</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary" id="submit-btn">
+              <span class="btn__label">Войти</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+
+            <p class="auth__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="auth__footer">Нет аккаунта? <a class="link" href="#">Создать</a></p>
+        </section>
+      </main>
+
+      <footer class="page__footer">
+        <p class="page__copyright">© 2026 AuthForm. Все права защищены.</p>
+        <nav class="page__footer-nav" aria-label="Навигация в подвале">
+          <a class="nav-link" href="#">Политика</a>
+          <a class="nav-link" href="#">Условия</a>
+        </nav>
+      </footer>
+    </div>
+
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  </body>
+</html>
